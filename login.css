@@ -1,0 +1,239 @@
+@font-face {
+    font-family: 'Roboto';
+    src: url('Roboto/Roboto-Regular.ttf');
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Roboto',sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+
+    /* Bleu institutionnel */
+    background:#0f172a;
+}
+
+.container{
+    position:relative;
+    width:256px;
+    height:256px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container span{
+    position:absolute;
+    left:0;
+    width:32px;
+    height:6px;
+
+    background:#1e3a5f;
+
+    border-radius:8px;
+
+    transform-origin:128px;
+
+    transform:
+    scale(2.2)
+    rotate(calc(var(--i) * (360deg / 50)));
+
+    animation:animateCircle 3s linear infinite;
+    animation-delay:calc(var(--i) * (3s / 50));
+}
+
+@keyframes animateCircle{
+
+    0%{
+        background:#3b82f6;
+    }
+
+    25%{
+        background:#1e3a5f;
+    }
+
+    100%{
+        background:#1e3a5f;
+    }
+}
+
+.login-box{
+    position:absolute;
+    width:420px;
+}
+
+.login-box form{
+    width:100%;
+    padding:0 50px;
+}
+
+h2{
+    font-size:2.2em;
+    color:#3b82f6;
+    text-align:center;
+    letter-spacing:2px;
+    margin-bottom:5px;
+}
+
+/* Sous-titre SecurePost */
+
+.subtitle{
+    text-align:center;
+    color:#cbd5e1;
+    font-size:13px;
+    margin-bottom:25px;
+    line-height:20px;
+}
+
+.input-box{
+    position:relative;
+    margin:25px 0;
+}
+
+.input-box input{
+
+    width:100%;
+    height:50px;
+
+    background:transparent;
+
+    border:2px solid #334155;
+
+    outline:none;
+
+    border-radius:40px;
+
+    font-size:1em;
+
+    color:#fff;
+
+    padding:0 20px;
+}
+
+.input-box input:focus,
+.input-box input:valid{
+    border-color:#3b82f6;
+}
+
+.input-box label{
+
+    position:absolute;
+
+    top:50%;
+
+    left:20px;
+
+    transform:translateY(-50%);
+
+    font-size:1em;
+
+    color:#cbd5e1;
+
+    pointer-events:none;
+
+    transition:.5s ease;
+}
+
+.input-box input:focus ~ label,
+.input-box input:valid ~ label{
+
+    top:0;
+
+    font-size:0.8em;
+
+    background:#0f172a;
+
+    padding:0 8px;
+
+    color:#3b82f6;
+}
+
+.forgot-pass{
+
+    margin:-15px 0 15px;
+
+    text-align:center;
+}
+
+.forgot-pass a{
+
+    font-size:0.85em;
+
+    color:#e2e8f0;
+
+    text-decoration:none;
+}
+
+.forgot-pass a:hover{
+    text-decoration:underline;
+}
+
+.btn{
+
+    width:100%;
+
+    height:48px;
+
+    background:#2563eb;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:40px;
+
+    cursor:pointer;
+
+    font-size:1em;
+
+    color:white;
+
+    font-weight:600;
+
+    letter-spacing:1px;
+
+    transition:0.3s;
+}
+
+.btn:hover{
+
+    background:#1d4ed8;
+}
+
+.signup-link{
+
+    margin:20px 0 10px;
+
+    text-align:center;
+}
+
+.signup-link p{
+
+    font-size:12px;
+
+    color:#94a3b8;
+
+    line-height:18px;
+}
+
+/* Petit badge Secure */
+
+.secure-badge{
+
+    text-align:center;
+
+    margin-top:10px;
+
+    color:#60a5fa;
+
+    font-size:12px;
+
+    letter-spacing:1px;
+}
